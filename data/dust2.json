@@ -116,7 +116,7 @@
                 "situation": "execute",
                 "instant": false,
                 "description": "CT Smoke for a B split, while crouched follow right part of the screwhead until you hit the darker part of the wood",
-                "technique": "Left Click, Crouch, Jumpthrow",
+                "technique": "Left Click, Crouched, Jumpthrow",
                 "landingPosition": {
                     "x": 49.59,
                     "y": 24.63

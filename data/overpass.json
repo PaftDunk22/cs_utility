@@ -1,0 +1,217 @@
+{
+    "T": 
+    {
+        "smoke": 
+        {
+            "heaven-smoke":
+            {
+                "landingSpotId": "heaven-smoke",
+                "name": "Heaven Smoke",
+                "difficulty": "basic",
+                "situation": "execute",
+                "instant": false,
+                "description": "Very simple B heaven smoke, aim at the part where the pipe becomes more narrow",
+                "technique": "Left Click",
+                "landingPosition": {
+                    "x": 58.43,
+        	        "y": 23.68
+                },
+                "originPosition": {
+                    "x": 61.56,
+        	        "y": 45.99
+                },
+                "setpos/setang": "setpos -1559.970581 -729.448730 108.791740;setang -30.388620 98.330475 0",
+                "image": "lineups/overpass/heaven-smoke.jpg",
+                "video": "lineups/overpass/heaven-smoke.mp4"
+            },
+            "trash-smoke":
+            {
+                "landingSpotId": "trash-smoke",
+                "name": "Trash Smoke",
+                "difficulty": "basic",
+                "situation": "execute",
+                "instant": false,
+                "description": "Very simple A trash smoke, aim at the top right of the black smudge on the wall",
+                "technique": "Left Click, Jumpthrow",
+                "landingPosition": {
+                    "x": 53.67,
+        	        "y": 15.93
+                },
+                "originPosition": {
+                    "x": 47.14,
+        	        "y": 47.62
+                },
+                "setpos/setang": "setpos -2319.471191 -771.581116 457.101715;setang -2.531978 80.507057 0",
+                "image": "lineups/overpass/a-trash-smoke.jpg",
+                "video": "lineups/overpass/a-trash-smoke.mp4"
+            },
+            "bank-smoke":
+            {
+                "landingSpotId": "bank-smoke",
+                "name": "Bank Smoke",
+                "difficulty": "basic",
+                "situation": "execute",
+                "instant": false,
+                "description": "A bank smoke, aim at the dot on the wall, then crouch and jump throw",
+                "technique": "Left Click, Crouched, Jumpthrow",
+                "landingPosition": {
+                    "x": 44.15,
+        	        "y": 14.57
+                },
+                "originPosition": {
+                    "x": 47.14,
+        	        "y": 47.62
+                },
+                "setpos/setang": "setpos -2319.470215 -772.628845 457.101715;setang -7.949496 91.090393 0",
+                "image": "lineups/overpass/bank-smoke.jpg",
+                "video": "lineups/overpass/bank-smoke.mp4"
+            },
+            "ABC smoke":
+            {
+                "landingSpotId": "ABC-smoke",
+                "name": "ABC Smoke",
+                "difficulty": "basic",
+                "situation": "execute",
+                "instant": false,
+                "description": "B site ABC/CT smoke, aim at the top left of letter 'n' on the billboard with -3y ",
+                "technique": "Both Clicks, Jumpthrow",
+                "landingPosition": {
+                    "x": 58.03,
+        	        "y": 36.47
+                },
+                "originPosition": {
+                    "x": 61.56,
+        	        "y": 45.99
+                },
+                "setpos/setang": "setpos -1559.968018 -729.448730 108.801300;setang -57.917004 104.999580 0",
+                "image": "lineups/overpass/ABC-smoke.jpg",
+                "video": "lineups/overpass/ABC-smoke.mp4"
+            }
+
+        },
+        "molotov": 
+        {
+            "headshot-molotov":
+            {
+                "landingSpotId": "headshot-molotov",
+                "name": "B Headshot Molotov",
+                "team": "T",
+                "type": "molotov",
+                "difficulty": "basic",
+                "situation": "execute",
+                "instant": false,
+                "description": "B headshot molotov, follow the top right of the window until you hit the top of the building",
+                "technique": "Left Click",
+                "landingPosition": {
+                    "x": 69.45,
+        	        "y": 26.67
+                },
+                "originPosition": {
+                    "x": 61.56,
+        	        "y": 45.99
+                },
+                "setpos/setang": "setpos -1558.739502 -729.448730 108.156769;setang -22.854589 69.967354 0",
+                "image": "lineups/overpass/headshot-molotov.jpg",
+                "video": "lineups/overpass/headshot-molotov.mp4"
+            },
+            "barrels-molotov":
+            {
+                "landingSpotId": "barrels-molotov",
+                "name": "B Barrels Molotov",
+                "team": "T",
+                "type": "molotov",
+                "difficulty": "basic",
+                "situation": "execute",
+                "instant": false,
+                "description": "B barrels molotov, aim at the black dot on the wood",
+                "technique": "Left Click, Jumpthrow",
+                "landingPosition": {
+                    "x": 74.35,
+        	        "y": 25.04
+                },
+                "originPosition": {
+                    "x": 61.56,
+        	        "y": 45.99
+                },
+                "setpos/setang": "setpos -1558.739502 -729.448730 108.156769;setang 3.600385 61.660027 0",
+                "image": "lineups/overpass/barrels-molotov.jpg",
+                "video": "lineups/overpass/barrels-molotov.mp4"
+            },
+            "truck-moltoov":
+            {
+                "landingSpotId": "truck-molotov",
+                "name": "Truck Molotov",
+                "team": "T",
+                "type": "molotov",
+                "difficulty": "basic",
+                "situation": "execute",
+                "instant": false,
+                "description": "A truck molotov that covers both sides, aim at bottom right of the white dot on the wall",
+                "technique": "Left Click, Jumpthrow",
+                "landingPosition": {
+                    "x": 52.18,
+        	        "y": 22.59
+                },
+                "originPosition": {
+                    "x": 47.14,
+        	        "y": 47.62
+                },
+                "setpos/setang": "setpos -2319.471191 -771.581116 457.101715;setang -0.826979 81.414459 0",
+                "image": "lineups/overpass/truck-molotov.jpg",
+                "video": "lineups/overpass/truck-molotov.mp4"
+            },
+            "dice-moltoov":
+            {
+                "landingSpotId": "dice-molotov",
+                "name": "Dice Molotov",
+                "team": "T",
+                "type": "molotov",
+                "difficulty": "basic",
+                "situation": "execute",
+                "instant": false,
+                "description": "A dice molotov that covers the entire backside forcing CTs to move",
+                "technique": "Left Click, Tap W + Jumpthrow",
+                "landingPosition": {
+                    "x": 43.06,
+        	        "y": 18.38
+                },
+                "originPosition": {
+                    "x": 48.23,
+        	        "y": 44.90
+                },
+                "setpos/setang": "setpos -2279.468750 -607.109314 454.311646;setang 1.537949 99.507904 0",
+                "image": "lineups/overpass/dice-molotov.jpg",
+                "video": "lineups/overpass/dice-molotov.mp4"
+            }
+
+        },
+        "flashbang": 
+        {
+
+        },
+        "grenade": 
+        {
+            
+        }
+    },
+
+    "CT": 
+    {
+        "smoke": 
+        {
+
+        },
+        "molotov": 
+        {
+
+        },
+        "flashbang": 
+        {
+
+        },
+        "grenade": 
+        {
+
+        }
+    }
+}
